@@ -19,6 +19,9 @@ Whine is scheduling website with a focus on the employee's experience. Website w
 ## EMPLOYEE'S TIME OFF REQUEST
 ![6](https://github.com/Nooklier/whine-2/assets/108591949/fa6660b5-be30-47b5-aaa7-9ff223b3cf9b)
 
+## EMPLOYEE'S TIME OFF REQUEST MODAL
+![WHINE - WIREFRAMES (7)](https://github.com/Nooklier/whine-2/assets/108591949/8fe4e795-212b-40da-9984-5257d7e603c7)
+
 ## EMPLOYEE'S PTO
 ![7](https://github.com/Nooklier/whine-2/assets/108591949/b2d6f1ae-c8af-464a-9e21-4de4c0f97f2a)
 
