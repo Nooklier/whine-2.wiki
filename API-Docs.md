@@ -1,6 +1,9 @@
 # Authentication API Documentation
 
-This documentation outlines the API endpoints involved in managing user authentication within a Flask application. It includes functionalities for checking user authentication, logging in, logging out, and signing up users.
+![WHINE](https://github.com/Nooklier/whine-2/assets/108591949/47755f68-f2e7-4b40-8710-573b15832bf3)
+
+This documentation outlines the API endpoints involved in managing user authentication within
+ a Flask application. It includes functionalities for checking user authentication, logging in, logging out, and signing up users.
 
 ## Endpoints
 
